@@ -1,0 +1,112 @@
+/* mainMenu.css */
+
+/* Diseño general */
+body {
+    background-color: #f4f4f4;  /* Fondo gris claro */
+    font-family: 'Arial', sans-serif;  /* Fuente limpia y moderna */
+    margin: 0;
+    padding: 0;
+    color: #495057;  /* Gris oscuro para el texto por defecto */
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    margin-top: 30px;
+    color: #212529;  /* Título en un negro suave */
+    font-size: 2.5rem;
+    font-weight: 600; /* Un toque más elegante */
+}
+
+/* Contenedor principal */
+#patientsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;  /* Aumentamos el espacio entre las tarjetas */
+    margin-top: 30px;
+    padding: 0 15px;
+}
+
+/* Tarjetas de paciente */
+.card {
+    width: 18rem; /* Establecer un tamaño fijo para las tarjetas */
+    border: 1px solid #dee2e6;  /* Borde gris claro */
+    border-radius: 8px;  /* Esquinas ligeramente redondeadas */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  /* Sombra sutil */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;  /* Animación suave */
+    overflow: hidden;
+}
+
+/* Estilo de imagen dentro de la tarjeta */
+.card-img-top {
+    height: 200px;  /* Limitar el tamaño de la imagen */
+    object-fit: cover;  /* Asegura que la imagen cubra todo el área */
+}
+
+/* Estilo para el contenido dentro de la tarjeta */
+.card-body {
+    background-color: #ffffff;
+    padding: 20px;
+}
+
+/* Título de la tarjeta */
+.card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #212529;  /* Color negro suave */
+    margin-bottom: 10px;
+}
+
+/* Texto de la tarjeta */
+.card-text {
+    font-size: 1rem;
+    color: #6c757d;  /* Gris oscuro para el texto */
+    margin-bottom: 15px;
+}
+
+/* Botón de la tarjeta */
+.btn-primary {
+    background-color: #343a40;  /* Gris oscuro */
+    border-color: #343a40;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    color: #fff;  /* Texto blanco para el botón */
+}
+
+.btn-primary:hover {
+    background-color: #495057;  /* Gris más claro en hover */
+    border-color: #495057;
+    cursor: pointer;
+    transform: translateY(-2px);  /* Sutil animación al pasar el ratón */
+}
+
+/* Animación de hover para tarjetas */
+.card:hover {
+    transform: translateY(-8px);  /* Sube la tarjeta ligeramente */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);  /* Aumenta la sombra al pasar el mouse */
+}
+
+/* Para pantallas pequeñas */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
+
+/* Para pantallas muy pequeñas (por ejemplo, móviles) */
+@media (max-width: 576px) {
+    .card {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+}

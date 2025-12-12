@@ -1,0 +1,76 @@
+/* grafica.css */
+
+/* Diseño general */
+body {
+    background-color: #f8f9fa;  /* Fondo gris claro */
+    font-family: 'Arial', sans-serif;  /* Fuente moderna y limpia */
+    margin: 0;
+    padding: 0;
+    color: #495057;  /* Gris oscuro para texto */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;  /* Tomar toda la altura de la ventana */
+}
+
+/* Estilo para el encabezado */
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #343a40;  /* Color oscuro para el título */
+}
+
+/* Contenedor del gráfico */
+.graph {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 900px;  /* Máximo ancho para el gráfico */
+}
+
+/* Estilo del canvas del gráfico */
+#sampleChart {
+    width: 100%;
+    height: 400px;
+    background-color: #ffffff;  /* Fondo blanco para el gráfico */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  /* Sombra sutil para darle profundidad */
+}
+
+#fftChart {
+    width: 100%;
+    height: 400px;
+    background-color: #ffffff;  /* Fondo blanco para el gráfico */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  /* Sombra sutil para darle profundidad */
+}
+
+/* Diseño para pantallas pequeñas */
+@media (max-width: 768px) {
+    h2 {
+        font-size: 1.75rem;  /* Reducción del tamaño del título en pantallas pequeñas */
+    }
+
+    .graph {
+        margin-top: 20px;
+    }
+
+    #sampleChart {
+        height: 300px;  /* Ajustar el alto en pantallas más pequeñas */
+    }
+}
+
+/* Estilo para pantallas aún más pequeñas (móviles) */
+@media (max-width: 576px) {
+    h2 {
+        font-size: 1.5rem;  /* Aún más pequeño para pantallas muy pequeñas */
+    }
+
+    #sampleChart {
+        height: 250px;  /* Ajuste de altura para dispositivos móviles */
+    }
+}

@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../Desktop/PlatformIOProjects"
+		},
+		{
+			"name": "IntroHardware",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"stdexcept": "cpp",
+			"string": "cpp"
+		}
+	}
+}

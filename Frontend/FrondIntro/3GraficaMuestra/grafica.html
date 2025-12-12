@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grafica de muestra</title>
+  <link href="./grafica.css" rel="stylesheet">
+  <style>
+    .graph {
+        width: 50%;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 id="sampleText">Muestra</h2>
+  <div class="graph">
+    <canvas id="sampleChart" width="400" height="200"></canvas>
+  </div>
+
+  <h2 id="fftText">FFT</h2>
+  <div class="graph">
+    <canvas id="fftChart" width="400" height="200"></canvas>
+  </div>
+  
+ <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+ <script src="./grafica.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+/* patientSamples.css */
+
+/* Diseño general */
+body {
+    background-color: #f4f4f4;  /* Fondo gris claro */
+    font-family: 'Arial', sans-serif;  /* Fuente limpia y moderna */
+    margin: 0;
+    padding: 0;
+    color: #495057;  /* Gris oscuro para el texto por defecto */
+}
+
+/* Título de la página */
+h1 {
+    text-align: center;
+    margin-top: 30px;
+    color: #212529;  /* Título en un negro suave */
+    font-size: 2.5rem;
+    font-weight: 600;  /* Estilo elegante para el título */
+}
+
+/* Contenedor principal de muestras */
+#samplesContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;  /* Espaciado entre las tarjetas */
+    margin-top: 30px;
+    padding: 0 15px;
+}
+
+/* Tarjetas de muestra */
+.card {
+    width: 18rem;  /* Tamaño fijo de las tarjetas */
+    border: 1px solid #dee2e6;  /* Borde gris claro */
+    border-radius: 8px;  /* Esquinas ligeramente redondeadas */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  /* Sombra sutil */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;  /* Animación de hover */
+    overflow: hidden;
+}
+
+/* Estilo de contenido dentro de la tarjeta */
+.card-body {
+    background-color: #ffffff;
+    padding: 20px;
+}
+
+/* Título de la tarjeta */
+.card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #212529;  /* Color negro suave */
+    margin-bottom: 10px;
+}
+
+/* Texto de la tarjeta (fecha) */
+.card-text {
+    font-size: 1rem;
+    color: #6c757d;  /* Gris oscuro para el texto */
+    margin-bottom: 15px;
+}
+
+/* Botón de la tarjeta (cambiado para coincidir con mainMenu.css) */
+.btn-primary {
+    background-color: #343a40;  /* Gris oscuro para el botón */
+    border-color: #343a40;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    color: #fff;  /* Texto blanco en el botón */
+}
+
+.btn-primary:hover {
+    background-color: #495057;  /* Gris más claro en hover */
+    border-color: #495057;
+    cursor: pointer;
+    transform: translateY(-2px);  /* Efecto al pasar el mouse */
+}
+
+/* Botón de inicio de muestra (cambiado para coincidir con mainMenu.css) */
+#startSampleButton {
+    display: block;
+    width: 250px;
+    margin: 30px auto;
+    background-color: #343a40; /* Gris oscuro para que coincida con el estilo */
+    border-color: #343a40;
+    padding: 12px 0;
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#startSampleButton:hover {
+    background-color: #495057;
+    border-color: #495057;
+    cursor: pointer;
+    transform: translateY(-2px);  /* Efecto al pasar el mouse */
+}
+
+/* Animación de hover para las tarjetas */
+.card:hover {
+    transform: translateY(-8px);  /* Sube la tarjeta ligeramente */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);  /* Aumenta la sombra al pasar el mouse */
+}
+
+/* Estilo para pantallas pequeñas */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .card {
+        width: 90%;  /* Tarjetas más anchas en pantallas pequeñas */
+    }
+}
+
+/* Para pantallas muy pequeñas (como en teléfonos móviles) */
+@media (max-width: 576px) {
+    .card {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    #startSampleButton {
+        width: 200px;  /* Ajustar el tamaño del botón en pantallas pequeñas */
+    }
+}
+
+/* Asegurar que los estilos de botones de Bootstrap se apliquen */
+/* Botones personalizados */
+.btn-custom-progress {
+    background-color: #17a2b8 !important;  /* Azul turquesa */
+    border-color: #17a2b8 !important;
+    color: white !important;
+}
+
+.btn-custom-progress:hover {
+    background-color: #138496 !important;
+    border-color: #117a8b !important;
+}
+
+.btn-custom-disabled {
+    background-color: #6c757d !important;  /* Gris */
+    border-color: #6c757d !important;
+    color: white !important;
+}
